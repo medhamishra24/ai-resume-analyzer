@@ -2,6 +2,10 @@
 
 An AI-powered Resume Analyzer built using FastAPI and Google Gemini API.
 
+## 🚀 Live Demo
+
+https://ai-resume-analyzer-j3b3.onrender.com
+
 ## Features
 
 - Upload Resume (PDF)
